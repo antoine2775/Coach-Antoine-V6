@@ -1,0 +1,9 @@
+COACH ANTOINE — HISTORIQUE DES VERSIONS
+
+V6.3.1  Interface premium et assistant d'accueil.
+V6.3.2  Bibliothèque de 112 exercices, filtres et favoris.
+V6.3.3  Séance guidée, minuteur et historique local.
+V6.3.4  Statistiques, graphique, calendrier et badges.
+V6.3.5  Projet complet, profil, écran de démarrage et PWA.
+V6.3.7  Version stable : dépendances corrigées, routes harmonisées,
+        numéro de version unifié et vérification de la syntaxe et des imports.

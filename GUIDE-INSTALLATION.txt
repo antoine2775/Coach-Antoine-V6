@@ -1,0 +1,24 @@
+COACH ANTOINE V6 FINAL — INSTALLATION
+=====================================
+
+MÉTHODE RECOMMANDÉE
+1. Conserver une copie de ton ancien dossier.
+2. Décompresser Coach-Antoine-V6-Final.zip.
+3. Ouvrir le dossier décompressé dans Visual Studio Code.
+4. Ouvrir le terminal.
+5. Exécuter :
+   npm install
+6. Puis :
+   npm run dev
+7. Ouvrir l'adresse indiquée par Vite.
+
+INSTALLATION SUR IPHONE OU IPAD
+1. Publier le dossier avec GitHub Pages ou un hébergement web HTTPS.
+2. Ouvrir le site dans Safari.
+3. Toucher le bouton Partager.
+4. Choisir « Sur l'écran d'accueil ».
+5. Confirmer avec « Ajouter ».
+
+IMPORTANT
+Les statistiques, favoris et paramètres sont enregistrés localement dans
+le navigateur utilisé. Ils ne sont pas synchronisés entre plusieurs appareils.

@@ -1,0 +1,21 @@
+COACH ANTOINE V6 FINAL — GUIDE UTILISATEUR
+==========================================
+
+ACCUEIL
+Le bouton « Commencer ma séance » lance la séance guidée du jour.
+
+EXERCICES
+Recherche parmi 112 exercices adaptés, filtre par catégorie, niveau,
+position ou favoris, puis ouvre une fiche détaillée.
+
+SÉANCE GUIDÉE
+Le minuteur enchaîne l'échauffement, les exercices, les pauses et le retour
+au calme. Une séance terminée est enregistrée automatiquement.
+
+PROGRÈS
+Consulte les séances, le temps total, les calories estimées, le graphique
+sur huit semaines, le calendrier et les badges.
+
+PROFIL
+Enregistre ton prénom, ton âge, ta taille, ton poids et ton objectif
+hebdomadaire. Les informations restent sur l'appareil.

@@ -1,0 +1,14 @@
+COACH ANTOINE V6.3.7 — SÉANCES PERSONNALISÉES
+
+Nouveautés :
+- choix de la durée : 10, 20, 30, 45 ou 60 minutes ;
+- choix du niveau et de l'objectif ;
+- mémorisation automatique des derniers choix ;
+- génération d'une séance complète sans exercice au sol ;
+- ordre fixe : échauffement, debout, chaise, haltères, étirements.
+
+Installation :
+1. Décompresser le ZIP.
+2. Ouvrir le dossier dans Visual Studio Code.
+3. Dans le terminal : npm install
+4. Puis : npm run dev

@@ -1,0 +1,11 @@
+Vérifications effectuées pour la V6.3.6 Stable
+
+- Arborescence complète contrôlée.
+- Tous les imports relatifs pointent vers des fichiers existants.
+- Syntaxe de tous les fichiers JavaScript et JSX contrôlée.
+- Numéro de version harmonisé en 6.3.6 Stable.
+- Dépendances Vite corrigées dans package.json.
+- Routes françaises et anglaises conservées.
+
+Lancement sous Windows : double-cliquer sur INSTALLER-ET-LANCER.bat
+ou utiliser npm install puis npm run dev dans Visual Studio Code.
